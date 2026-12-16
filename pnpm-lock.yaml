@@ -16,7 +16,7 @@ specifiers:
   prettier: 3.10.3
   pretty-quick: 4.2.2
   react: 17.0.2
-  release-it: 21.2.0
+  release-it: 21.3.0
   release-it-plugin-esm-bundle: 3.0.0
   rollup: 2.80.0
 
@@ -36,8 +36,8 @@ devDependencies:
   prettier: 3.10.3
   pretty-quick: 4.2.2_prettier@3.10.3
   react: 17.0.2
-  release-it: 21.2.0
-  release-it-plugin-esm-bundle: 3.0.0_release-it@21.2.0
+  release-it: 21.3.0
+  release-it-plugin-esm-bundle: 3.0.0_release-it@21.3.0
   rollup: 2.80.0
 
 packages:
@@ -6695,12 +6695,12 @@ packages:
     resolution: {integrity: sha512-AWnkgV488lCVqrUX69PppbdtfuHANXBPIpozr9NbjNp+MZTKtFeBvu8+bSwzxY3EUn0vCOa3MEXTi15eUc+d3A==}
     dev: true
 
-  /release-it-plugin-esm-bundle/3.0.0_release-it@21.2.0:
+  /release-it-plugin-esm-bundle/3.0.0_release-it@21.3.0:
     resolution: {integrity: sha512-3N85d6C37Dk1ArUazjOz4nwubOGZS6fL7QLG1Hr0ZXAz7CDLiBfEeq3VccHkT8U0Ho797gWDA2FY36kVDmmpHw==}
     peerDependencies:
       release-it: '>=15.0.0'
     dependencies:
-      release-it: 21.2.0
+      release-it: 21.3.0
     dev: true
 
   /release-it/13.7.1:
@@ -6743,8 +6743,8 @@ packages:
       - encoding
     dev: true
 
-  /release-it/21.2.0:
-    resolution: {integrity: sha512-3VQ4bfHm89eG1dFtlfITE065w2VXysJ7dtMaYvrghV91nG+blpDHWSLx+lcAbY0eQ1pVwy9hRtbShNWhbTv4ow==}
+  /release-it/21.3.0:
+    resolution: {integrity: sha512-VxZgLND3X79Hdwpf7IOayKJJO7QYEAcxdFoi3cLeG5x3gLSf6V/wh8XGmg3TQp0eBsBI94uwNmp46svSHFl52g==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
     dependencies:
